@@ -1,0 +1,25 @@
+.bi-facebook:hover{
+    font-size: 50px;
+    color: blue;
+    margin-right: 20px;
+}
+.bi-instagram:hover{
+    font-size: 50px;
+    color:purple;
+    margin-right: 20px;
+}
+.decor{
+    text-decoration: none;
+}
+.bi-github:hover{
+    font-size: 50px;
+    color: purple;
+}
+ul{
+    list-style: none;
+}
+.bi-youtube:hover{
+    font-size: 50px;
+    color: red;
+
+}
